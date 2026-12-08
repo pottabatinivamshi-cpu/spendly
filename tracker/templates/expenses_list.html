@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h2>Your Expenses</h2>
+<head>
+    <meta charset="UTF-8">
+    <title>Expenses list</title>
+    <link rel="stylesheet" href="/static/expenses_list.css">
+</head>
+<table>
+    <tr>
+        <th>Title</th>
+        <th>Amount</th>
+        <th>Category</th>
+        <th>Date</th>
+        <th>Actions</th>
+    </tr>
+
+    {% for e in expenses %}
+    <tr>
+        <td>{{ e.title }}</td>
+        <td>₹{{ e.amount }}</td>
+        <td>{{ e.category }}</td>
+        <td>{{ e.date }}</td>
+        <td>
+            <a class="btn-edit" href="/edit/{{ e.id }}/">Edit</a>
+            <a class="btn-delete" href="/delete/{{ e.id }}/">Delete</a>
+        </td>
+    </tr>
+    {% endfor %}
+</table>
+
+{% endblock %}

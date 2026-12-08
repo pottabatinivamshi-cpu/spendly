@@ -1,0 +1,63 @@
+body {
+    font-family: "Poppins";
+    background: #f8f9fc;
+    padding: 40px;
+}
+
+.form-box {
+    width: 450px;
+    background: white;
+    margin: auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #4e73df;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background: #1cc88a;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #17a673;
+}
+/* Success Message Notification */
+.success-msg {
+    width: 80%;
+    margin: 10px auto;
+    background: #d4edda;
+    color: #155724;
+    padding: 12px 20px;
+    border-left: 6px solid #28a745;
+    border-radius: 8px;
+    font-size: 16px;
+    display: none; /* Initially hidden */
+    animation: fadeIn 0.8s ease;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

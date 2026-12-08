@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h1>Dashboard</h1>
+<link rel="stylesheet" href="/static/dashboard.css">
+
+<div class="card">
+    <h2>Total Expense This Month: ₹{{ total_monthly }}</h2>
+</div>
+
+<h3>Recent Expenses</h3>
+
+<table>
+    <tr>
+        <th>Title</th>
+        <th>Amount</th>
+        <th>Category</th>
+        <th>Date</th>
+    </tr>
+
+    {% for e in recent %}
+    <tr>
+        <td>{{ e.title }}</td>
+        <td>₹{{ e.amount }}</td>
+        <td>{{ e.category }}</td>
+        <td>{{ e.date }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+{% endblock %}

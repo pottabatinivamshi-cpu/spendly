@@ -1,0 +1,41 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h2>Add New Expense</h2>
+<head>
+    <meta charset="UTF-8">
+    <title>Add expense</title>
+    <link rel="stylesheet" href="/static/add_expense.css">
+</head>
+<form method="POST">
+    {% csrf_token %}
+    
+    <label>Title:</label>
+    <input type="text" name="title" required>
+
+    <label>Amount:</label>
+    <input type="number" name="amount" required>
+
+    <label>Category:</label>
+    <select name="category">
+        <option>Food</option>
+        <option>Travel</option>
+        <option>Shopping</option>
+        <option>Bills</option>
+        <option>Others</option>
+    </select>
+
+    <label>Date:</label>
+    <input type="date" name="date" required>
+
+    <label>Notes:</label>
+    <textarea name="note"></textarea>
+
+    <button type="submit">Add Expense</button>
+    <div class="success-msg" id="successMessage">
+    Expense successfully added!
+</div>
+
+</form>
+
+{% endblock %}

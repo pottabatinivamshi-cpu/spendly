@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    font-family: "Poppins";
+    background: #f8f9fc;
+}
+
+.navbar {
+    background: #4e73df;
+    padding: 15px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+}
+
+.dashboard {
+    padding: 30px;
+}
+
+.card-container {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    width: 250px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    color: #4e73df;
+    margin-bottom: 10px;
+}
+
+.card .amount {
+    font-size: 28px;
+    font-weight: bold;
+}

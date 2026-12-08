@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h2>Expense Tracker</h2>
+        <ul>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="add_expense.html">Add Expense</a></li>
+            <li><a href="expenses_list.html">View Expenses</a></li>
+            <li><a href="logout.html">Logout</a></li>
+        </ul>
+    </nav>
+
+    
+    <div class="section-info">
+        <p><strong>Dashboard:</strong> View your total expenses and recent activity.</p>
+        <p><strong>Add Expense:</strong> Add a new transaction to your expense list.</p>
+        <p><strong>View Expenses:</strong> Check all your recorded expenses in one place.</p>
+        <p><strong>Logout:</strong> Safely sign out from the Expense Tracker.</p>
+    </div>
+
+    <div class="container">
+        {% block content %}
+        {% endblock %}
+    </div>
+
+</body>
+</html>
+
+
